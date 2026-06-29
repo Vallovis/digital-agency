@@ -1,99 +1,62 @@
-# 🌐 Digital Agency — Landing Page
+# DWEL
 
-> Современный, адаптивный лендинг для digital-агентства, специализирующегося на креативном брендинге и уникальных дизайн-решениях.
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
----
+> DWEL — це сучасний веб-інтерфейс для управління житлом, орендою та нерухомістю. Проект надає зручні інструменти для пошуку, бронювання та управління об'єктами нерухомості з інтуїтивно зрозумілим дизайном та повною адаптивністю.
 
-## 🚀 Ключевые особенности
+## Table of Contents
 
-| Блок | Описание |
-|------|----------|
-| **Адаптивная навигация** | Якорное меню с плавной прокруткой и CTA-кнопкой |
-| **Hero Showcase** | Динамичный многослойный фон с ключевым изображением |
-| **Сетка услуг** | 4 карточки: Web Design, Branding, Packaging, Strategy |
-| **Профиль команды** | Детальная презентация ведущего маркетолога |
-| **Видео-презентация** | Интерактивный блок «Watch how we work» |
-| **Преимущества** | 6 функциональных элементов (адаптивность, кастомизация, анимация) |
-| **Отзывы клиентов** | Блок обратной связи с SVG-логотипами партнёров |
-| **Тарифы** | 4 тарифных плана: Freelancer, Corporate, Agency, Enterprise |
+- [Installation](#installation)
+- [Usage](#usage)
+- [Features](#features)
+- [Contributing](#contributing)
+- [License](#license)
+- [Author](#author)
 
----
+## Installation
 
-## 📸 Медиа-ресурсы
+# Клонування репозиторію
+git clone https://github.com/user/repo.git
+cd repo
 
-| Компонент | Файлы | Описание |
-|-----------|-------|----------|
-| **Hero Area** | `images/Background.png`, `images/Hero-area-Image.png` | Фон и центральный график первого экрана |
-| **Фото команды** | `images/Johnatan-Doe.png` | Портрет маркетинг-специалиста |
-| **Кнопка плеера** | `images/Play button.png` | Элемент запуска видео |
-| **Иконки услуг** | `images/icon/*.png` | Тематические иконки карточек |
-| **Логотипы партнёров** | `images/Logoipsum.svg` | SVG-логотипы для блока отзывов |
-| **Социальные иконки** | `images/icon/socials/*.svg` | Facebook, Twitter, WhatsApp, Instagram |
+# Встановлення залежностей
+npm install
 
----
+# Запуск у режимі розробки
+npm run dev
 
-## 🛠️ Технологии
+# Збірка для продакшену
+npm run build
 
-- **HTML5** — семантическая разметка
-- **CSS3** — внешний файл стилей (`style.css`)
-- **Google Fonts** — типографика **Work Sans** (400, 500, 700)
+## Usage
 
----
+### Базовий приклад
 
-## 📁 Структура проекта
+```javascript
+import { DWEL } from 'dwel';
 
-```
-.
-├── index.html          # Основной файл разметки
-├── style.css           # Главный лист стилей
-├── favicon.ico         # Иконка вкладки браузера
-└── images/
-    ├── Logo.png
-    ├── Background.png
-    ├── Hero-area-Image.png
-    ├── Johnatan-Doe.png
-    ├── Play button.png
-    ├── Logoipsum.svg
-    ├── how-we-work.png
-    ├── Profile.jpg
-    ├── box-icon.png
-    ├── icon-brending.png
-    ├── icon-checklist.png
-    ├── icon-crafted.png
-    ├── icon-customize.png
-    ├── icon-effective-support.png
-    ├── icon-Responsive-on-device.png
-    ├── icon-save your-time.png
-    ├── icon-sleek.png
-    ├── icon-web-design.png
-    └── icon/
-        └── socials/
-            ├── facebook.svg
-            ├── twitter.svg
-            ├── WhatsApp.svg
-            └── instagram.svg
-```
+const app = new DWEL({
+  apiUrl: 'https://api.dwel.example.com',
+  locale: 'uk-UA',
+  theme: 'light'
+});
 
----
+app.init();
 
-## ⚙️ Запуск
+## Features
 
-1. Склонируйте репозиторий или скачайте архив.
-2. Убедитесь, что `index.html`, `style.css` и папка `images/` находятся в одной директории.
-3. Откройте `index.html` в любом современном браузере.
+- Швидкий та легкий — мінімальний час на старт та освоєння
+- Простий у налаштуванні — гнучка конфігурація під будь-які потреби
+- Повна документація — детальні гайди та приклади використання
 
----
+## Contributing
 
-## 🎨 Цветовая палитра
+Contributions are welcome! Please feel free to submit a Pull Request.
 
-| Цвет | HEX | Использование |
-|------|-----|---------------|
-| Основной акцент | `#35afbf` | Кнопки, ссылки, выделения |
-| Тёмный текст | `#252626` | Заголовки |
-| Светлый текст | `#707273` | Описания |
-| Серый текст | `#969999` | Навигация |
-| Фон карточки | `#d1f4f9` | Акцентная карточка услуг |
-| Фон отзывов | `#d1f4f9` | Секция testimonial |
-| Фон футера | `#2c353e` | Подвал |
+## License
 
----
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Author
+
+**Vfrcbv** - [GitHub](https://github.com/Vallovis)
